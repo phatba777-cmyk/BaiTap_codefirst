@@ -1,0 +1,98 @@
+﻿@page "/danh-sach-linh-kien"
+@using BT_Code_First.Models
+@using Microsoft.EntityFrameworkCore
+@inject IDbContextFactory<MyAppContext> DbFactory
+@implements IDisposable
+
+<PageTitle>Danh sách Linh Kiện - Phát</PageTitle>
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="text-primary fw-bold">HỆ THỐNG QUẢN LÝ LINH KIỆN</h2>
+        <span class="badge bg-secondary">Cập nhật: @DateTime.Now.ToString("dd/MM/yyyy")</span>
+    </div>
+
+    @if (linhKiens == null)
+    {
+        <div class="d-flex justify-content-center">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Loading...</span>
+            </div>
+            <p class="ms-3">Đang kết nối Database, vui lòng đợi...</p>
+        </div>
+    }
+    else if (!linhKiens.Any())
+    {
+        <div class="alert alert-warning">
+            Không tìm thấy linh kiện nào trong Database. Phát hãy kiểm tra lại bước Seed Data nhé!
+        </div>
+    }
+    else
+    {
+        <div class="card shadow border-0">
+            <div class="card-body p-0">
+                <table class="table table-hover mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th class="ps-3">#</th>
+                            <th>Tên Linh Kiện</th>
+                            <th>Hãng Sản Xuất</th>
+                            <th class="text-end">Giá Bán</th>
+                            <th class="text-center">Số Lượng</th>
+                            <th>Ngày Nhập</th>
+                            <th class="pe-3">Ghi Chú</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var lk in linhKiens)
+                        {
+                            <tr>
+                                <td class="ps-3">@lk.Id</td>
+                                <td class="fw-bold text-navy">@lk.TenLinhKien</td>
+                                <td>
+                                    <span class="badge rounded-pill bg-info text-dark">@lk.HangSanXuat</span>
+                                </td>
+                                <td class="text-end text-danger fw-bold">@lk.GiaBan.ToString("N0") đ</td>
+                                <td class="text-center">
+                                    <span class="@(lk.SoLuong < 10 ? "text-warning fw-bold" : "")">@lk.SoLuong</span>
+                                </td>
+                                <td>@lk.NgayNhap.ToString("dd/MM/yyyy")</td>
+                                <td class="pe-3 text-muted small">@lk.GhiChu</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer bg-light text-end">
+                <strong>Tổng số mặt hàng: @linhKiens.Count</strong>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private List<LinhKien>? linhKiens;
+    private MyAppContext? _context;
+
+    protected override async Task OnInitializedAsync()
+    {
+        // Khởi tạo context và lấy dữ liệu từ SQL Server
+        _context = DbFactory.CreateDbContext();
+        
+        // Thêm một chút delay nhẹ để hiệu ứng loading trông xịn hơn
+        await Task.Delay(500);
+        
+        linhKiens = await _context.LinhKiens.ToListAsync();
+    }
+
+    public void Dispose()
+    {
+        _context?.Dispose();
+    }
+}
+
+<style>
+    .text-navy { color: #001f3f; }
+    .table-hover tbody tr:hover { background-color: #f8f9fa; cursor: pointer; }
+    .card { border-radius: 15px; overflow: hidden; }
+</style>

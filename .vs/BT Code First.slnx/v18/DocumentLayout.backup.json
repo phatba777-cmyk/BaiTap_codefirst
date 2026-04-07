@@ -3,8 +3,16 @@
   "WorkspaceRootPath": "E:\\BT Code First\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\BT Code First\\Migrations\\20260407063904_InitialCreateV4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260407063904_InitialCreateV4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\components\\pages\\linhkienlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:components\\pages\\linhkienlist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\migrations\\20260407063904_initialcreatev4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:migrations\\20260407063904_initialcreatev4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -34,11 +42,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "E:\\BT Code First\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Components\\Layout\\NavMenu.razor",
+              "ToolTip": "E:\\BT Code First\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T07:03:34.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "LinhKienList.razor",
+              "DocumentMoniker": "E:\\BT Code First\\Components\\Pages\\LinhKienList.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\LinhKienList.razor",
+              "ToolTip": "E:\\BT Code First\\Components\\Pages\\LinhKienList.razor",
+              "RelativeToolTip": "Components\\Pages\\LinhKienList.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T07:00:26.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "20260407063904_InitialCreateV4.cs",
               "DocumentMoniker": "E:\\BT Code First\\Migrations\\20260407063904_InitialCreateV4.cs",
               "RelativeDocumentMoniker": "Migrations\\20260407063904_InitialCreateV4.cs",
@@ -51,20 +85,18 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "20260407062759_InitialCreate.cs",
               "DocumentMoniker": "E:\\BT Code First\\Migrations\\20260407062759_InitialCreate.cs",
               "RelativeDocumentMoniker": "Migrations\\20260407062759_InitialCreate.cs",
               "ToolTip": "E:\\BT Code First\\Migrations\\20260407062759_InitialCreate.cs",
               "RelativeToolTip": "Migrations\\20260407062759_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T06:27:59.483Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T06:27:59.483Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\BT Code First\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -72,12 +104,11 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T06:20:45.772Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T06:20:45.772Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\BT Code First\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
@@ -85,12 +116,11 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-07T06:16:52.56Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T06:16:52.56Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "MyAppContext.cs",
               "DocumentMoniker": "E:\\BT Code First\\Models\\MyAppContext.cs",
               "RelativeDocumentMoniker": "Models\\MyAppContext.cs",
@@ -98,12 +128,11 @@
               "RelativeToolTip": "Models\\MyAppContext.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAYwAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T06:03:38.117Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T06:03:38.117Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "LinhKien.cs",
               "DocumentMoniker": "E:\\BT Code First\\Models\\LinhKien.cs",
               "RelativeDocumentMoniker": "Models\\LinhKien.cs",
