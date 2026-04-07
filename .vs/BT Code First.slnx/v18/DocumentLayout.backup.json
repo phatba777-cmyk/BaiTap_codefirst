@@ -1,12 +1,71 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "E:\\BT Code First\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\models\\myappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:models\\myappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\models\\linhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:models\\linhkien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|e:\\bt code first\\bt code first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0AF90C9-B720-89FD-0E44-1633D56EAE6D}|BT Code First.csproj|solutionrelative:bt code first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MyAppContext.cs",
+              "DocumentMoniker": "E:\\BT Code First\\Models\\MyAppContext.cs",
+              "RelativeDocumentMoniker": "Models\\MyAppContext.cs",
+              "ToolTip": "E:\\BT Code First\\Models\\MyAppContext.cs",
+              "RelativeToolTip": "Models\\MyAppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T06:03:38.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinhKien.cs",
+              "DocumentMoniker": "E:\\BT Code First\\Models\\LinhKien.cs",
+              "RelativeDocumentMoniker": "Models\\LinhKien.cs",
+              "ToolTip": "E:\\BT Code First\\Models\\LinhKien.cs",
+              "RelativeToolTip": "Models\\LinhKien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T06:03:02.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BT Code First",
+              "DocumentMoniker": "E:\\BT Code First\\BT Code First.csproj",
+              "RelativeDocumentMoniker": "BT Code First.csproj",
+              "ToolTip": "E:\\BT Code First\\BT Code First.csproj",
+              "RelativeToolTip": "BT Code First.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T06:02:06.305Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
